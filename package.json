@@ -17,9 +17,9 @@
     "react-scripts": "^2.1.5"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "mocha -w test/helpers.js test/*.js",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
+    "test": "mocha --timeout 5000 -w test/helpers.js test/*.js",
     "eject": "react-scripts eject"
   },
   "devDependencies": {
